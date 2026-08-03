@@ -1,0 +1,18 @@
+{
+  "name": "instagram-comment-automation",
+  "version": "1.0.0",
+  "description": "Automacao que responde no direct quem comenta palavras-chave em um reel especifico do Instagram, com fallback quando o DM da pessoa esta fechado.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
